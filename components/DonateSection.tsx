@@ -1,3 +1,4 @@
+import Link from "next/link";
 export default function DonateSection() {
   return (
     <section className="bg-[#111827] py-32 text-white">
@@ -58,21 +59,23 @@ export default function DonateSection() {
 
             </div>
 
-            <button
-              className="
-                mt-12
-                rounded-2xl
-                bg-amber-500
-                px-8
-                py-4
-                font-semibold
-                text-black
-                transition-all
-                hover:scale-105
-              "
-            >
-              Donate Now
-            </button>
+            <Link
+                href="/donate"
+                className="
+                    inline-block
+                    mt-12
+                    rounded-2xl
+                    bg-amber-500
+                    px-8
+                    py-4
+                    font-semibold
+                    text-black
+                    transition-all
+                    hover:scale-105
+                "
+                >
+                Donate Now
+                </Link>
 
           </div>
         </div>
