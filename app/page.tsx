@@ -4,6 +4,7 @@ import Memories from "@/components/Memories";
 import Values from "@/components/Values";
 import Countdown from "@/components/Countdown";
 import GalleryPreview from "@/components/GalleryPreview";
+import FestivalHighlights from "@/components/FestivalHighlights";
 
 export default function Home() {
   return (
@@ -14,6 +15,7 @@ export default function Home() {
       <Memories />
       <Values />
       <GalleryPreview />
+      <FestivalHighlights />
     </main>
   );
 }
