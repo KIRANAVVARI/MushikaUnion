@@ -6,17 +6,17 @@ const memories = [
   {
     year: "2026",
     image:
-      "https://images.unsplash.com/photo-1604608672516-4f0d7f0e8d35?q=80&w=1200",
+      "/gallery/2026/hero.jpeg",
   },
   {
     year: "2025",
     image:
-      "https://images.unsplash.com/photo-1578926375605-eaf7559b1458?q=80&w=1200",
+      "/gallery/2025/hero.jpeg",
   },
   {
     year: "2024",
     image:
-      "https://images.unsplash.com/photo-1518164344705-47542687000d?q=80&w=1200",
+      "/gallery/2024/hero.jpeg",
   },
 ];
 
