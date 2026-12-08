@@ -2,13 +2,13 @@ import Link from "next/link";
 
 export default function Navbar() {
   return (
-    <nav className="bg-orange-600 text-white">
-      <div className="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
-        <h1 className="text-xl font-bold">
-          🐭 Mushika Union
+    <nav className="fixed top-0 z-50 w-full border-b border-white/10 bg-black/30 backdrop-blur-md">
+      <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 text-white">
+        <h1 className="font-bold tracking-wider">
+          MUSHIKA UNION
         </h1>
 
-        <div className="flex gap-6">
+        <div className="flex gap-6 text-sm">
           <Link href="/">Home</Link>
           <Link href="/about">About</Link>
           <Link href="/gallery">Gallery</Link>
