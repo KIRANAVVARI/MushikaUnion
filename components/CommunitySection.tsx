@@ -25,7 +25,7 @@ export default function CommunitySection() {
 
         <div className="mt-16 overflow-hidden rounded-[40px] border border-amber-400/20">
           <img
-            src="/gallery/2026/1.jpeg"
+            src="/gallery/committe.jpeg"
             alt="Mushika Union Family"
             className="w-full object-cover"
           />
