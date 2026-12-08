@@ -92,7 +92,7 @@ export default function DonatePage() {
             <div className="flex justify-center">
               <div className="rounded-3xl bg-white p-4">
                 <Image
-                  src="/donate/upi-qr.jpeg"
+                  src="/gallery/qr-code.jpeg"
                   alt="QR Code"
                   width={350}
                   height={350}
