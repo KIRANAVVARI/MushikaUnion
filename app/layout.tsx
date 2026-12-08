@@ -3,6 +3,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import { Cinzel, Poppins } from "next/font/google";
+import Footer from "@/components/Footer";
 
 const cinzel = Cinzel({
   subsets: ["latin"],
@@ -36,7 +37,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${cinzel.variable} ${poppins.variable}`}
     >
-      <body className="min-h-full flex flex-col"><Navbar />{children}</body>
+      <body className="min-h-full flex flex-col"><Navbar />{children}<Footer /></body>
     </html>
   );
 }

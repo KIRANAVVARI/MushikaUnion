@@ -32,17 +32,22 @@ export default function Countdown() {
     };
   };
 
-  const [timeLeft, setTimeLeft] = useState(
-    calculateTimeLeft()
-  );
+  const [timeLeft, setTimeLeft] = useState({
+  days: 0,
+  hours: 0,
+  minutes: 0,
+  seconds: 0,
+});
 
   useEffect(() => {
-    const timer = setInterval(() => {
-      setTimeLeft(calculateTimeLeft());
-    }, 1000);
+  setTimeLeft(calculateTimeLeft());
 
-    return () => clearInterval(timer);
-  }, []);
+  const timer = setInterval(() => {
+    setTimeLeft(calculateTimeLeft());
+  }, 1000);
+
+  return () => clearInterval(timer);
+}, []);
 
   return (
     <section className="bg-[#0B1020] py-24 text-white">
