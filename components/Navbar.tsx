@@ -23,7 +23,7 @@ export default function Navbar() {
         {/* Desktop Menu */}
         <div className="hidden md:flex gap-6 text-sm">
           <Link href="/">Home</Link>
-          <Link href="/gallery">Gallery</Link>
+          <Link href="/memories">Memories</Link>
           <Link href="/donate">Donate</Link>
         </div>
 
