@@ -60,11 +60,11 @@ export default function Navbar() {
       </Link>
 
       <Link
-        href="/gallery"
+        href="/memories"
         className="py-4 text-lg text-amber-100 hover:text-amber-300"
         onClick={() => setMenuOpen(false)}
       >
-        Gallery
+        Memories
       </Link>
 
       <Link

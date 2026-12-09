@@ -20,7 +20,7 @@ export default function Home() {
       <CommunitySection />
       <Memories />
       <Values />
-      <GalleryPreview />
+      {/* <GalleryPreview /> */}
       <DonateSection />
     </main>
   );

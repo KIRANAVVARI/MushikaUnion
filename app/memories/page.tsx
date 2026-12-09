@@ -21,7 +21,7 @@ export default function MemoriesPage() {
                 "var(--font-cinzel)",
             }}
           >
-            Ganesh Utsav Memories
+            Mushika Union Memories
           </h1>
 
         </div>

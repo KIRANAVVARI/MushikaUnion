@@ -1,4 +1,5 @@
 "use client";
+import Link from "next/link";
 
 import { motion } from "framer-motion";
 
@@ -66,9 +67,24 @@ export default function Memories() {
                     Ganesh Utsav Memories
                   </p>
 
-                  <button className="mt-6 rounded-xl border border-amber-400 px-5 py-2 text-amber-300 transition hover:bg-amber-400 hover:text-black">
+                  <Link
+                    href={`/memories/${item.year}`}
+                    className="
+                      inline-block
+                      mt-6
+                      rounded-xl
+                      border
+                      border-amber-400
+                      px-5
+                      py-2
+                      text-amber-300
+                      transition
+                      hover:bg-amber-400
+                      hover:text-black
+                    "
+                  >
                     Explore
-                  </button>
+                  </Link>
                 </div>
               </div>
             </motion.div>
