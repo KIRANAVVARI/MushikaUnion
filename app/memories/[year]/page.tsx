@@ -1,8 +1,10 @@
 import fs from "fs";
 import path from "path";
 import Link from "next/link";
-export const instant = false;
 
+import MemoryGallery from "@/components/MemoryGallery";
+
+export const instant = false;
 
 export default async function YearGallery({
   params,
@@ -86,32 +88,9 @@ export default async function YearGallery({
 
         {/* Gallery */}
 
-        <div className="columns-1 gap-6 md:columns-2 lg:columns-3">
-          {images.map((image) => (
-            <div
-              key={image}
-              className="
-                mb-6
-                overflow-hidden
-                rounded-3xl
-                border
-                border-white/10
-              "
-            >
-              <img
-                src={image}
-                alt=""
-                className="
-                  w-full
-                  object-cover
-                  transition-all
-                  duration-700
-                  hover:scale-105
-                "
-              />
-            </div>
-          ))}
-        </div>
+        {images.length > 0 && (
+          <MemoryGallery images={images} />
+        )}
 
       </div>
     </main>
