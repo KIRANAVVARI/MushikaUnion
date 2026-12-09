@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import { motion } from "framer-motion";
+import Link from "next/link";
 
 export default function Hero() {
   return (
@@ -137,36 +138,39 @@ export default function Hero() {
             sm:w-auto
           "
         >
-          <button
+          <Link
+            href="/memories"
             className="
-              rounded-xl
-              bg-amber-500
-              px-8
-              py-4
-              font-semibold
-              text-black
-              transition
-              hover:scale-105
+            rounded-xl
+            bg-amber-500
+            px-8
+            py-4
+            font-semibold
+            text-black
+            transition
+            hover:scale-105
             "
           >
             Explore Memories
-          </button>
+          </Link>
 
-          <button
+
+          <Link
+            href="/donate"
             className="
-              rounded-xl
-              border
-              border-amber-400
-              px-8
-              py-4
-              text-amber-300
-              transition
-              hover:bg-amber-400
-              hover:text-black
+            rounded-xl
+            border
+            border-amber-400
+            px-8
+            py-4
+            text-amber-300
+            transition
+            hover:bg-amber-400
+            hover:text-black
             "
           >
             Support Us
-          </button>
+          </Link>
         </motion.div>
 
       </div>
