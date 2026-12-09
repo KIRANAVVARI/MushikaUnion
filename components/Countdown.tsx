@@ -50,7 +50,7 @@ export default function Countdown() {
 }, []);
 
   return (
-    <section className="bg-[#0B1020] py-24 text-white">
+    <section className="bg-[#0B1020] py-16 md:py-24 text-white">
       <div className="mx-auto max-w-7xl px-6">
 
         <div className="text-center">
@@ -59,7 +59,7 @@ export default function Countdown() {
           </p>
 
           <h2
-            className="mt-4 text-5xl font-bold text-amber-100"
+            className="mt-4 text-3xl md:text-5xl font-bold text-amber-100"
             style={{ fontFamily: "var(--font-cinzel)" }}
           >
             Ganesh Chaturthi 2027
@@ -70,7 +70,7 @@ export default function Countdown() {
           </p>
         </div>
 
-        <div className="mt-16 grid grid-cols-2 gap-6 md:grid-cols-4">
+        <div className="mt-16 grid grid-cols-2 gap-3 md:gap-6 md:grid-cols-4">
 
           {/* Days */}
           <div
@@ -80,7 +80,7 @@ export default function Countdown() {
               bg-gradient-to-b
               from-white/10
               to-white/5
-              p-8
+              p-5 md:p-8
               text-center
               backdrop-blur-lg
               shadow-[0_0_40px_rgba(245,158,11,0.08)]
@@ -92,7 +92,7 @@ export default function Countdown() {
           >
             <div
               className="
-                text-6xl
+                text-4xl md:text-6xl
                 font-bold
                 bg-gradient-to-b
                 from-yellow-200
@@ -102,10 +102,12 @@ export default function Countdown() {
                 text-transparent
               "
             >
-              {timeLeft.days}
+              {<span className="whitespace-nowrap">
+  {timeLeft.days}
+</span>}
             </div>
 
-            <p className="mt-3 tracking-[0.2em] text-gray-300">
+            <p className="mt-3 tracking-[0.1em] md:tracking-[0.2em] text-gray-300">
               DAYS
             </p>
           </div>
@@ -118,7 +120,7 @@ export default function Countdown() {
               bg-gradient-to-b
               from-white/10
               to-white/5
-              p-8
+              p-5 md:p-8
               text-center
               backdrop-blur-lg
               shadow-[0_0_40px_rgba(245,158,11,0.08)]
@@ -130,7 +132,7 @@ export default function Countdown() {
           >
             <div
               className="
-                text-6xl
+                text-4xl md:text-6xl
                 font-bold
                 bg-gradient-to-b
                 from-yellow-200
@@ -140,10 +142,12 @@ export default function Countdown() {
                 text-transparent
               "
             >
-              {timeLeft.hours}
+              {<span className="whitespace-nowrap">
+  {timeLeft.hours}
+</span>}
             </div>
 
-            <p className="mt-3 tracking-[0.2em] text-gray-300">
+            <p className="mt-3 tracking-[0.1em] md:tracking-[0.2em] text-gray-300">
               HOURS
             </p>
           </div>
@@ -156,7 +160,7 @@ export default function Countdown() {
               bg-gradient-to-b
               from-white/10
               to-white/5
-              p-8
+              p-5 md:p-8
               text-center
               backdrop-blur-lg
               shadow-[0_0_40px_rgba(245,158,11,0.08)]
@@ -168,7 +172,7 @@ export default function Countdown() {
           >
             <div
               className="
-                text-6xl
+                text-4xl md:text-6xl
                 font-bold
                 bg-gradient-to-b
                 from-yellow-200
@@ -178,10 +182,12 @@ export default function Countdown() {
                 text-transparent
               "
             >
-              {timeLeft.minutes}
+              {<span className="whitespace-nowrap">
+  {timeLeft.minutes}
+</span>}
             </div>
 
-            <p className="mt-3 tracking-[0.2em] text-gray-300">
+            <p className="mt-3 tracking-[0.1em] md:tracking-[0.2em] text-gray-300">
               MINUTES
             </p>
           </div>
@@ -194,7 +200,7 @@ export default function Countdown() {
               bg-gradient-to-b
               from-white/10
               to-white/5
-              p-8
+              p-5 md:p-8
               text-center
               backdrop-blur-lg
               shadow-[0_0_40px_rgba(245,158,11,0.08)]
@@ -206,7 +212,7 @@ export default function Countdown() {
           >
             <div
               className="
-                text-6xl
+                text-4xl md:text-6xl
                 font-bold
                 bg-gradient-to-b
                 from-yellow-200
@@ -216,10 +222,12 @@ export default function Countdown() {
                 text-transparent
               "
             >
-              {timeLeft.seconds}
+              {<span className="whitespace-nowrap">
+  {timeLeft.seconds}
+</span>}
             </div>
 
-            <p className="mt-3 tracking-[0.2em] text-gray-300">
+            <p className="mt-3 tracking-[0.1em] md:tracking-[0.2em] text-gray-300">
               SECONDS
             </p>
           </div>
