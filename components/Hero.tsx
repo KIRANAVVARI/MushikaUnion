@@ -62,7 +62,7 @@ export default function Hero() {
             fontFamily: "var(--font-cinzel)",
           }}
         >
-          MUSHIKA UNION
+          MUSHIKA UNION TADIPATRI
         </motion.h1>
 
         {/* Location */}
