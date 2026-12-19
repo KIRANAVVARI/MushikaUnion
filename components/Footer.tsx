@@ -73,6 +73,12 @@ export default function Footer() {
               >
                 Donate
               </Link>
+              <Link
+                href="/donation-status"
+                className="block text-gray-400 transition hover:text-amber-300"
+              >
+                Track Donation
+              </Link>
 
             </div>
           </div>

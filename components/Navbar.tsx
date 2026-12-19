@@ -25,6 +25,7 @@ export default function Navbar() {
           <Link href="/">Home</Link>
           <Link href="/memories">Memories</Link>
           <Link href="/donate">Donate</Link>
+          <Link href="/donation-status">Track Donation</Link>
         </div>
 
         {/* Mobile Button */}
@@ -73,6 +74,13 @@ export default function Navbar() {
         onClick={() => setMenuOpen(false)}
       >
         Donate
+      </Link>
+      <Link
+        href="/donation-status"
+        className="py-4 text-lg text-amber-100 hover:text-amber-300"
+        onClick={() => setMenuOpen(false)}
+      >
+        Track Donation
       </Link>
 
     </div>
