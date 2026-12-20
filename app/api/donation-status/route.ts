@@ -37,8 +37,8 @@ export async function GET(request: NextRequest) {
     let query = supabaseAdmin
       .from("donations")
       .select(
-        "tracking_id, donor_name, donor_mobile, donor_email, amount, upi_transaction_id, payment_status, receipt_number, created_at, approved_at"
-      );
+  "id, tracking_id, donor_name, donor_mobile, donor_email, amount, upi_transaction_id, payment_status, receipt_number, created_at, approved_at"
+);
 
     if (type === "tracking") {
       query = query.eq("tracking_id", value.toUpperCase());

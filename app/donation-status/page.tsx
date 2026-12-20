@@ -2,8 +2,10 @@
 
 import { Suspense, useEffect, useState } from "react";
 import { useSearchParams } from "next/navigation";
+import { generateDonationReceipt } from "@/lib/generateDonationReceipt";
 
 type Donation = {
+  id: string;
   tracking_id: string;
   donor_name: string;
   donor_mobile: string | null;
@@ -84,7 +86,58 @@ function DonationStatusContent() {
       setLoading(false);
     }
   };
+  const downloadReceipt = async (donation: Donation) => {
+  setError("");
 
+  try {
+    const params = new URLSearchParams({
+      tracking_id: donation.tracking_id,
+    });
+
+    const response = await fetch(
+      `/api/donations/receipt/${donation.id}?${params.toString()}`,
+      {
+        cache: "no-store",
+      }
+    );
+
+    if (!response.ok) {
+      const data = await response.json();
+
+      throw new Error(
+        data.error || "Unable to download receipt."
+      );
+    }
+
+    const blob = await response.blob();
+
+    const url = URL.createObjectURL(blob);
+
+    const link = document.createElement("a");
+
+    link.href = url;
+
+    link.download = `Mushika-Union-${
+      donation.receipt_number || "Receipt"
+    }.pdf`;
+
+    document.body.appendChild(link);
+
+    link.click();
+
+    link.remove();
+
+    setTimeout(() => {
+      URL.revokeObjectURL(url);
+    }, 1000);
+  } catch (err) {
+    setError(
+      err instanceof Error
+        ? err.message
+        : "Receipt download failed."
+    );
+  }
+};
   const formatAmount = (amount: number) =>
     new Intl.NumberFormat("en-IN", {
       style: "currency",
@@ -329,19 +382,36 @@ function DonationStatusContent() {
                       />
 
                     </div>
+                    {/* DOWNLOAD RECEIPT */}
 
-                    {donation.payment_status === "approved" && (
-                      <div className="mt-7">
-                        {donation.receipt_number ? (
-                          <p className="text-sm text-green-400">
-                            Payment approved. Receipt details are available.
-                          </p>
-                        ) : (
-                          <p className="text-sm text-amber-300">
-                            Payment approved. Receipt generation is pending.
-                          </p>
-                        )}
-                      </div>
+                    {donation.payment_status === "approved" &&
+                      donation.receipt_number && (
+                        <div className="mt-8 border-t border-white/10 pt-6">
+                          <div className="rounded-2xl border border-amber-400/20 bg-amber-400/5 p-6 text-center">
+                            <h3
+                              className="text-xl font-semibold text-amber-300"
+                              style={{
+                                fontFamily: "var(--font-cinzel)",
+                              }}
+                            >
+                              With Lord Ganesha&apos;s Blessings
+                            </h3>
+
+                            <p className="mt-3 text-sm leading-relaxed text-gray-300">
+                              Thank you for being part of the Mushika Union
+                              family. Your devotional gratitude letter
+                              is ready to download.
+                            </p>
+
+                            <button
+                              type="button"
+                              onClick={() => downloadReceipt(donation)}
+                              className="mt-6 w-full rounded-xl bg-gradient-to-r from-amber-400 to-yellow-600 px-6 py-4 font-bold text-black transition hover:opacity-80 sm:w-auto"
+                            >
+                              Download Gratitude Letter ↓
+                            </button>
+                          </div>
+                        </div>
                     )}
 
                   </div>
